@@ -23,6 +23,8 @@ sh check.sh
 
 ## Образ PostgreSQL
 
+Compose загружает [skotinka/docker-lab-postgres:1.0](https://hub.docker.com/r/skotinka/docker-lab-postgres) из Docker Hub. Образ поддерживает Linux на AMD64 и ARM64. Для самостоятельной сборки из корня проекта выполните `docker build -t skotinka/docker-lab-postgres:1.0 ./postgres`.
+
 [Dockerfile](postgres/Dockerfile) расширяет `postgres:17-alpine` и включает SQL-файл в каталог инициализации. При первом запуске с пустым томом создаются таблица и записи. Для проверки содержимого выполните
 
 ```sh

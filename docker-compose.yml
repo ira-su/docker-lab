@@ -29,8 +29,7 @@ services:
       retries: 30
 
   postgresql:
-    image: ${PG_IMAGE:-lab-postgres:1.0}
-    build: ./postgres
+    image: skotinka/docker-lab-postgres:1.0
     environment:
       POSTGRES_DB: people
       POSTGRES_USER: student
